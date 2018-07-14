@@ -1,3 +1,3 @@
 LINUX
 
-1) Commans
+1) Commands
