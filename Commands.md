@@ -8,4 +8,8 @@ https://help.github.com/articles/organizing-information-with-tables/
 | ls \| grep 'pattern' \| xargs rm | Giving grep output to rm. <br> ^ -> Startswith | ls \| grep '^Dar' \| xargs rm | 
 | grep 'pattern1 \\\| pattern 2' filename | Grep OR Using \\\| <br> \| -> Or operator | ls \| grep 'Tech\\\|Sales' employee.txt |
 | grep -E 'pattern1 \| pattern2' filename <br> egrep 'pattern1 \| pattern2' filename | Grep OR Using -E or egrep <br> -E -> extended regexp. | grep -E 'Tech\|Sales' employee.txt <br> egrep 'Tech\|Sales' employee.txt| 
+|grep -E 'pattern1.*pattern2 \| pattern2.*pattern1' filename | grep all the lines that contain both “Manager” and “Sales” in it (in any order). | grep -E 'Manager.*Sales\|Sales.*Manager' employee.txt|
+|grep -v 'pattern1' filename | Grep NOT using grep -v <br> -v option is for invert match| grep -v Sales employee.txt <br>  egrep 'Manager\|Developer' employee.txt \| grep -v Sales|
+
+
 
