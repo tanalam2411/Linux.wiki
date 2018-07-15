@@ -11,3 +11,4 @@ https://help.github.com/articles/organizing-information-with-tables/
 |grep -E 'pattern1.*pattern2 \| pattern2.*pattern1' filename | grep all the lines that contain both “Manager” and “Sales” in it (in any order). | grep -E 'Manager.*Sales\|Sales.*Manager' employee.txt|
 |grep -v 'pattern1' filename | Grep NOT using grep -v <br> -v option is for invert match| grep -v Sales employee.txt <br>  egrep 'Manager\|Developer' employee.txt \| grep -v Sales|
 |sed --in-place '/pattern/d' filename | Remove all lines matching pattern from file  | sed --in-place '/processing/d' rest.log|
+|pkill -9 -f process_name | Kill all process by process name  | pkill -9 -f run.py|
