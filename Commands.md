@@ -15,7 +15,7 @@ https://help.github.com/articles/organizing-information-with-tables/
         Detecting pattern at the end of a line. <br> -R -> recursively, $ -> matches end of line
     </td>
     <td class="tg-yw4l">
-    ls -R \| grep '\.rar$'
+    ls -R | grep '\.rar$'
     </td>
   </tr>
 
@@ -55,7 +55,7 @@ https://help.github.com/articles/organizing-information-with-tables/
         grep all the lines that contain both “Manager” and “Sales” in it (in any order).
     </td>
     <td class="tg-yw4l">
-    grep -E 'Manager.*Sales\|Sales.*Manager' employee.txt
+    grep -E 'Manager.*Sales|Sales.*Manager' employee.txt
     </td>
   </tr>
     
