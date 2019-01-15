@@ -88,7 +88,47 @@ https://help.github.com/articles/organizing-information-with-tables/
     pkill -9 -f run.py
     </td>
   </tr>
+
+  <tr>
+    <td class="tg-yw4l">!!
+    <td class="tg-yw4l">
+        Repeat previous command
+    </td>
+    <td class="tg-yw4l">
+    $ visudo <br> : Permission denied <br>  $ sudo !!
+    </td>
+  </tr>
     
+  <tr>
+    <td class="tg-yw4l"> ctrl + x + e
+    <td class="tg-yw4l">
+        Opens editor, add one or more commands and save it. It will run all the cmds.
+    </td>
+    <td class="tg-yw4l">
+    <br>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="tg-yw4l"> fc
+    <td class="tg-yw4l">
+        Opens editor, with last cmd, add more commands or not and save it. It will run all the cmds.
+    </td>
+    <td class="tg-yw4l">
+    <br>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="tg-yw4l"> trailing space before $cmd
+    <td class="tg-yw4l">
+        Will not add it to the history
+    </td>
+    <td class="tg-yw4l">
+    $ lscpu <br> $  free -m $ history <br> $ 2014  lscpu <br> 2015  history
+    </td>
+  </tr>
+
 </table>
 
 
