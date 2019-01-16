@@ -129,6 +129,39 @@ https://help.github.com/articles/organizing-information-with-tables/
     </td>
   </tr>
 
+  <tr>
+    <td class="tg-yw4l"> 
+        ssh -L local_port:127.0.0.1:remote_port remote_user@remote_addr -N
+    <td class="tg-yw4l">
+        Port forwarding: Will point local port to remote's remote port
+    </td>
+    <td class="tg-yw4l">
+    ssh -L 3337:127.0.0.1:6379 root@emkc.org -N
+    </td>
+  </tr>
+
+  <tr>
+    <td class="tg-yw4l"> 
+        tee
+    <td class="tg-yw4l">
+      tee: Intercept stdout and log to a file
+    </td>
+    <td class="tg-yw4l">
+    $ cat out.txt | tee -a log.txt | cat > /dev/null <br> -a is for append
+    </td>
+  </tr>
+
+  <tr>
+    <td class="tg-yw4l"> 
+        disown
+    <td class="tg-yw4l">
+      leaves terminal withour killing child processes
+    </td>
+    <td class="tg-yw4l">
+     $ disown -a && exit
+    </td>
+  </tr>
+
 </table>
 
 
