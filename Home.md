@@ -6,5 +6,7 @@ LINUX
 
 3) Gitlab - https://github.com/NETWAYS/gitlab-training
 
+4) *** https://www.mjmwired.net/kernel/Documentation/
+
 TODO:
 1) watch -n 120 tmux capture-pane -J -p -t 0 > /tmp/currentsql.txt
