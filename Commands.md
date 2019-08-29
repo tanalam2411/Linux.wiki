@@ -167,10 +167,10 @@ https://help.github.com/articles/organizing-information-with-tables/
     <td class="tg-yw4l"> 
         ip addr
     <td class="tg-yw4l">
-      
+      show interfaces
     </td>
     <td class="tg-yw4l">
-     
+     ip addr
     </td>
   </tr>
 
@@ -179,10 +179,10 @@ https://help.github.com/articles/organizing-information-with-tables/
     <td class="tg-yw4l"> 
         ip route show
     <td class="tg-yw4l">
-      
+      routing table
     </td>
     <td class="tg-yw4l">
-     
+     route -n
     </td>
   </tr>
 
@@ -190,10 +190,10 @@ https://help.github.com/articles/organizing-information-with-tables/
     <td class="tg-yw4l"> 
         iptables -L -t nat -v
     <td class="tg-yw4l">
-      
+      firewall rules
     </td>
     <td class="tg-yw4l">
-     
+     iptables -L
     </td>
   </tr>
 
@@ -202,10 +202,10 @@ https://help.github.com/articles/organizing-information-with-tables/
     <td class="tg-yw4l"> 
         iptables -L -t filter -v
     <td class="tg-yw4l">
-      
+      firewall rules
     </td>
     <td class="tg-yw4l">
-     
+     iptables -L
     </td>
   </tr>
 
