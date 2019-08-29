@@ -162,6 +162,54 @@ https://help.github.com/articles/organizing-information-with-tables/
     </td>
   </tr>
 
+
+  <tr>
+    <td class="tg-yw4l"> 
+        ip addr
+    <td class="tg-yw4l">
+      
+    </td>
+    <td class="tg-yw4l">
+     
+    </td>
+  </tr>
+
+
+  <tr>
+    <td class="tg-yw4l"> 
+        ip route show
+    <td class="tg-yw4l">
+      
+    </td>
+    <td class="tg-yw4l">
+     
+    </td>
+  </tr>
+
+  <tr>
+    <td class="tg-yw4l"> 
+        iptables -L -t nat -v
+    <td class="tg-yw4l">
+      
+    </td>
+    <td class="tg-yw4l">
+     
+    </td>
+  </tr>
+
+
+  <tr>
+    <td class="tg-yw4l"> 
+        iptables -L -t filter -v
+    <td class="tg-yw4l">
+      
+    </td>
+    <td class="tg-yw4l">
+     
+    </td>
+  </tr>
+
+
 </table>
 
 
