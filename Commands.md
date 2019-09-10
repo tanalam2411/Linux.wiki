@@ -230,6 +230,7 @@ https://help.github.com/articles/organizing-information-with-tables/
      firewall add rule. 
 
      $ firewall-cmd --reload
+
     </td>
   </tr>
 
