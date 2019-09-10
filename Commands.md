@@ -209,6 +209,28 @@ https://help.github.com/articles/organizing-information-with-tables/
     </td>
   </tr>
 
+  <tr>
+    <td class="tg-yw4l"> 
+        firewall-cmd --list-ports
+    <td class="tg-yw4l">
+      firewall list ports
+    </td>
+    <td class="tg-yw4l">
+     firewall list ports
+    </td>
+  </tr>
+
+  <tr>
+    <td class="tg-yw4l"> 
+        firewall-cmd --zone=public --add-port=$PORT_NUM/tcp --permanent
+    <td class="tg-yw4l">
+      firewall add rule
+    </td>
+    <td class="tg-yw4l">
+     firewall add rule. 
+     firewall-cmd --reload
+    </td>
+  </tr>
 
 </table>
 
