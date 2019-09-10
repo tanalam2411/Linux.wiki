@@ -228,9 +228,7 @@ https://help.github.com/articles/organizing-information-with-tables/
     </td>
     <td class="tg-yw4l">
      firewall add rule. 
-
      $ firewall-cmd --reload
-
     </td>
   </tr>
 
