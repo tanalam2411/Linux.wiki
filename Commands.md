@@ -245,6 +245,42 @@ https://help.github.com/articles/organizing-information-with-tables/
   </tr>
 
 
+  <tr>
+    <td class="tg-yw4l"> 
+       groupadd $group_name
+    <td class="tg-yw4l">
+      Create Group
+    </td>
+    <td class="tg-yw4l">
+      sudo groupadd docker
+    </td>
+  </tr>
+
+
+  <tr>
+    <td class="tg-yw4l"> 
+       usermod -aG $group_name $USER
+    <td class="tg-yw4l">
+      Add user to group
+    </td>
+    <td class="tg-yw4l">
+      sudo usermod -aG docker $USER
+    </td>
+  </tr>
+
+
+  <tr>
+    <td class="tg-yw4l"> 
+       newgrp $group_name
+    <td class="tg-yw4l">
+      Activate the changes to groups
+    </td>
+    <td class="tg-yw4l">
+      newgrp docker 
+    </td>
+  </tr>
+
+
 </table>
 
 
