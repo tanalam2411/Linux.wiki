@@ -232,6 +232,19 @@ https://help.github.com/articles/organizing-information-with-tables/
     </td>
   </tr>
 
+
+  <tr>
+    <td class="tg-yw4l"> 
+       nmcli -p dev
+    <td class="tg-yw4l">
+      list interfaces and status
+    </td>
+    <td class="tg-yw4l">
+      nmcli -p dev
+    </td>
+  </tr>
+
+
 </table>
 
 
