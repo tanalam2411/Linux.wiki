@@ -281,6 +281,19 @@ https://help.github.com/articles/organizing-information-with-tables/
   </tr>
 
 
+
+
+  <tr>
+    <td class="tg-yw4l"> 
+       echo $PATH|sed s/:/\\n/g
+    <td class="tg-yw4l">
+      Split path by `:`
+    </td>
+    <td class="tg-yw4l">
+      echo $PATH|sed s/:/\\n/g
+    </td>
+  </tr>
+
 </table>
 
 
