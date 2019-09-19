@@ -10,3 +10,5 @@
 > https://www.virtuq.com/module_details/linux-system-programming/play
 
 > https://www.tecmint.com/install-nagios-in-linux/
+
+> Linux networking: http://linux-training.be/linuxnet.pdf
