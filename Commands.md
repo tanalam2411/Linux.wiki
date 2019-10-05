@@ -294,6 +294,19 @@ https://help.github.com/articles/organizing-information-with-tables/
     </td>
   </tr>
 
+
+  <tr>
+    <td class="tg-yw4l"> 
+       apt-mark hold $package-name
+    <td class="tg-yw4l">
+      Holds on for the automatic update of that pkg
+    </td>
+    <td class="tg-yw4l">
+      apt-mark hold docker-ce
+    </td>
+  </tr>
+
+
 </table>
 
 
