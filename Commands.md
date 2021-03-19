@@ -306,6 +306,16 @@ https://help.github.com/articles/organizing-information-with-tables/
     </td>
   </tr>
 
+  <tr>
+    <td class="tg-yw4l"> 
+       Get Just IP Address 
+    <td class="tg-yw4l">
+      Get only IP Address
+    </td>
+    <td class="tg-yw4l">
+      https://opensource.com/article/18/5/how-find-ip-address-linux
+    </td>
+  </tr>
 
 </table>
 
